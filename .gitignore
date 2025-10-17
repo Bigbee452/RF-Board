@@ -1,0 +1,11 @@
+*.bak
+*.bck
+*.kicad_pcb-bak
+*.kicad_sch-bak
+*.kicad_prl
+*.sch-bak
+*.tmp
+*-save.pro
+*-save.kicad_pcb
+/Hardware/RF_Board-backups
+fp-info-cache
